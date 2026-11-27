@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Invoice Mate – offline invoices for small businesses</title>
+<meta name="description" content="Make invoices, quotations and receipts on your phone, track who owes you, and get paid faster. Works fully offline.">
+<link rel="icon" href="icon-512.png">
+<style>
+  :root { --teal: #0F766E; --teal-dark: #115E59; --amber: #F59E0B; --ink: #0F172A; --muted: #475569; --line: #E2E8F0; --bg: #F8FAFC; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font: 16px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; color: var(--ink); background: var(--bg); }
+  .hero { background: linear-gradient(135deg, var(--teal), var(--teal-dark)); color: #fff; padding: 48px 16px 56px; }
+  .wrap { max-width: 980px; margin: 0 auto; }
+  .brand { display: flex; align-items: center; gap: 12px; font-weight: 800; font-size: 20px; }
+  .brand img { width: 48px; height: 48px; border-radius: 12px; }
+  .hero-grid { display: grid; grid-template-columns: 1.2fr 1fr; gap: 32px; align-items: center; margin-top: 32px; }
+  h1 { font-size: clamp(30px, 5vw, 46px); line-height: 1.1; margin: 0 0 14px; }
+  .lead { font-size: 19px; opacity: .92; margin: 0 0 24px; }
+  .badge { display: inline-block; background: #fff; color: var(--teal-dark); font-weight: 700; padding: 12px 20px; border-radius: 999px; text-decoration: none; }
+  .note { font-size: 14px; opacity: .8; margin-top: 10px; }
+  .phone { justify-self: center; width: min(280px, 80vw); border-radius: 28px; box-shadow: 0 24px 60px rgba(0,0,0,.35); border: 6px solid #0b3d3a; }
+  section { padding: 48px 16px; }
+  h2 { font-size: 28px; margin: 0 0 20px; }
+  .features { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+  .card { background: #fff; border: 1px solid var(--line); border-radius: 16px; padding: 18px; }
+  .card h3 { margin: 0 0 6px; font-size: 17px; }
+  .card p { margin: 0; color: var(--muted); font-size: 15px; }
+  .shots { display: flex; gap: 14px; overflow-x: auto; padding-bottom: 8px; }
+  .shots img { width: 200px; flex: none; border-radius: 16px; border: 1px solid var(--line); }
+  .privacy { background: #ECFDF5; border: 1px solid #A7F3D0; border-radius: 16px; padding: 20px; }
+  footer { border-top: 1px solid var(--line); padding: 24px 16px; color: var(--muted); font-size: 14px; }
+  a { color: var(--teal); }
+  @media (max-width: 760px) {
+    .hero-grid { grid-template-columns: 1fr; }
+    .features { grid-template-columns: 1fr; }
+  }
+</style>
+</head>
+<body>
+<div class="hero">
+  <div class="wrap">
+    <div class="brand"><img src="icon-512.png" alt="">Invoice Mate</div>
+    <div class="hero-grid">
+      <div>
+        <h1>Invoices and receipts from your phone. No internet needed.</h1>
+        <p class="lead">Bill customers, record payments, chase what you are owed on WhatsApp, and see how your business
+          is doing, all in one simple app.</p>
+        <span class="badge">Coming soon to Google Play</span>
+        <p class="note">Free · Android · Works fully offline</p>
+      </div>
+      <img class="phone" src="shot-home.png" alt="Invoice Mate home screen showing money owed and recent invoices">
+    </div>
+  </div>
+</div>
+
+<section>
+  <div class="wrap">
+    <h2>Everything a small business needs</h2>
+    <div class="features">
+      <div class="card"><h3>Invoices, quotes and credit notes</h3><p>Professional PDFs with your logo, colours, signature and a pay QR code. Four designs to choose from.</p></div>
+      <div class="card"><h3>Payments and receipts</h3><p>Record cash, mobile money or bank payments and send a receipt in one tap.</p></div>
+      <div class="card"><h3>Get paid faster</h3><p>See who is overdue and send friendly reminders on WhatsApp or SMS, one after another.</p></div>
+      <div class="card"><h3>Any currency</h3><p>Your own currency by default, and invoices in another currency for customers abroad.</p></div>
+      <div class="card"><h3>Stock and barcodes</h3><p>Scan items onto invoices, keep count of stock and get warned before you run out.</p></div>
+      <div class="card"><h3>Expenses and profit</h3><p>Snap receipts, sort spending by category and see your profit in the reports.</p></div>
+      <div class="card"><h3>Repeating invoices</h3><p>Rent, subscriptions and regular orders are invoiced automatically.</p></div>
+      <div class="card"><h3>Print anywhere</h3><p>A4 or Letter printers, and Bluetooth receipt printers (58 and 80 mm).</p></div>
+      <div class="card"><h3>Safe backups</h3><p>Back up to your own Google Drive, or keep a backup file. Lock the app with your fingerprint.</p></div>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap">
+    <h2>A look inside</h2>
+    <div class="shots">
+      <img src="shot-invoices.png" alt="Invoice list">
+      <img src="shot-invoice.png" alt="An invoice with its payments">
+      <img src="shot-new-invoice.png" alt="Creating a new invoice">
+      <img src="shot-reports.png" alt="Reports with profit and expenses">
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap privacy">
+    <h2 style="font-size:22px;margin-bottom:8px">Your data stays on your phone</h2>
+    <p style="margin:0">Invoice Mate has no accounts, no ads and no tracking. Your records are stored on your device,
+      and backups go only to your own Google Drive if you turn them on. Read the
+      <a href="privacy.html">privacy policy</a>.</p>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">Invoice Mate · <a href="privacy.html">Privacy policy</a> · Contact: <a href="mailto:endinov25@gmail.com">endinov25@gmail.com</a></div>
+</footer>
+</body>
+</html>
